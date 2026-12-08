@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: Lightweight Pedestrian Bridge Design
